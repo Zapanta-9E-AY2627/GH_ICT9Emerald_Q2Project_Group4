@@ -1,0 +1,31 @@
+.d-flex{
+position: sticky;
+left: auto;
+}
+
+body{
+    background-image: url(https://kommodo.ai/i/UZLXEJGJ3gc5XuHCBfxJ);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.rounded-circle{
+    width: 100px;
+    padding: 5px;
+}
+
+
+.container{
+    border-radius: 10px;
+
+}
+
+
+h2{
+    margin-top: 10px;
+}
+
+
+
