@@ -1,31 +1,34 @@
-.d-flex{
-position: sticky;
-left: auto;
-}
-
 body{
-    background-image: url(https://kommodo.ai/i/UZLXEJGJ3gc5XuHCBfxJ);
+    background-image: url(https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/dd77fda9-d2bd-47aa-9576-830b020639f2/JAR_4005a+%281%29.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-
-.rounded-circle{
-    width: 100px;
+.img{
+    width: 200px;
     padding: 5px;
 }
 
-
-.container{
-    border-radius: 10px;
-
+.content{
+    box-shadow: 10px 10px 22px 0px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 10px 10px 22px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 10px 10px 22px 0px rgba(0,0,0,0.75);
 }
 
-
-h2{
-    margin-top: 10px;
+#title{
+    box-shadow: 10px 10px 22px 0px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 10px 10px 22px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 10px 10px 22px 0px rgba(0,0,0,0.75);
 }
 
+navbar-brand{
+    width: 200;
+}
 
-
+footer{
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    padding: 20px;
+}
