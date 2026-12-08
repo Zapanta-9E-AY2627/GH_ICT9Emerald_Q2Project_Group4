@@ -3,221 +3,175 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Q2 Prokect</title>
-    <!-- CSS -->
-<link rel="stylesheet" href="style.css">
+    <title>Q2 Project</title>
 
-<!-- BOOTSTRAP -->
+    <link rel="stylesheet" href="style.css">
 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </head>
-
-<header class="header">
-    
- <nav class="navbar navbar-expand-sm bg-dark">
-        <div class="container-fluid">
-            
-            <!-- LOGO -->
-            <img src="https://obmontessori.orangeapps.ph/landing/obmontessori/images/ob-logo.png" alt="Logo" style="width: 200px;"> 
-    
-            <!-- MENU -->
-            <div class="collapse navbar-collapse" id="mynavbar">
-                <ul class="navbar-nav me-auto">
-    
-                    <li class="nav-item">
-                        <a class="nav-link m-2 text-light" href="index.html">Home</a>
-                    </li> 
-    
-                    <li class="nav-item">
-                        <a class="nav-link m-2 text-secondary" href="courses.html">Courses</a>
-                    </li>
-    
-                    <li class="nav-item">
-                        <a class="nav-link m-2 text-secondary" href="enroll.html">Enroll</a>
-                    </li>
-    
-                    <li class="nav-item">
-                        <a class="nav-link m-2 text-secondary" href="contact.html">Contact Us</a>
-                    </li>
-                    
-                    <li class="nav-item">
-                        <a class="nav-link m-2 text-secondary" href="aboutus.html">About Us</a>
-                    </li> 
-    
-                </ul>
-    
-                <!-- SEARCH -->
-                <form class="d-flex">
-                    <button class="btn btn-primary m-2" type="button"><a class="text-light" href="contact.html">Sign Up</a></button>
-                </form>
-            </div>
-        </div>
-    </nav>
-
-    
-</header>
-
-
 <body class="enroll-page">
-    
- <!-- ENROLL -->
+
+    <header>
+        <nav class="navbar navbar-expand-sm bg-dark">
+            <div class="container-fluid">
+                    
+                <!-- LOGO -->
+                <img src="https://obmontessori.orangeapps.ph/landing/obmontessori/images/ob-logo.png" alt="Logo" style="width: 200px;"> 
+            
+                 <!-- MENU -->
+                <div class="collapse navbar-collapse" id="mynavbar">
+                    <ul class="navbar-nav me-auto">
+        
                         <li class="nav-item">
-                            <a class="nav-link m-2 p-2" href="javascript:void(0)">Enroll Now!</a>
+                            <a class="nav-link m-2 text-secondary" href="index.html">Home</a>
+                        </li> 
+            
+                        <li class="nav-item">
+                            <a class="nav-link m-2 text-secondary" href="courses.html">Courses</a>
                         </li>
+            
+                        <li class="nav-item">
+                            <a class="nav-link m-2 text-light" href="enroll.html">Enroll</a>
+                        </li>
+            
+                        <li class="nav-item">
+                            <a class="nav-link m-2 text-secondary" href="contact.html">Contact Us</a>
+                        </li>
+                            
+                        <li class="nav-item">
+                            <a class="nav-link m-2 text-secondary" href="aboutus.html">About Us</a>
+                        </li> 
                     </ul>
-
-
-                    <form class="d-flex">
-                        <input class="form-control me-2" type="text" placeholder="Search">
-                        <button class="btn btn-primary" type="button">Search</button>
+            
+                    <!-- SEARCH -->
+                    <form class="d-flex text-center">
+                        <button class="btn btn-primary m-2" type="button"><a class="text-light" href="contact.html">Sign Up</a></button>
                     </form>
                 </div>
             </div>
         </nav>
     </header>
 
-
     <!-- HERO -->
-    <div class="container p-3 my-5 bg-light shadow">
-        <h1 class="text-center text-primary"><strong>OBMC Student Enrollment Form</strong></h1>
-        <p class="text-center">Fill out the form to enroll for the upcoming school year!</p>
+    <div class="container p-3 my-5 bg-primary shadow">
+        <h1 class="text-center text-light"><strong>OBMC Student Enrollment Form</strong></h1>
+        <p class="text-center text-light">Fill out the form to enroll for the upcoming school year!</p>
     </div>
-
 
     <!-- MAIN -->
-    <div class="row m-3">
-        <div class="col-md-12">
-            <form class="form-inline">
-                <div class="container bg-light p-5 shadow">
-                        <h2 class="text-primary">Student Information</h2>
+    <form class="form-inline">
+        <div class="container bg-light p-5 shadow">
+            <h2 class="text-primary">Student Information</h2>
 
+                <!-- NAME -->
+                <div class="row">
+                     <div class="col-md-5">
+                        <label class="form-check-label"></label>
+                        <p>First Name</p>
+                        <input type="text" class="form-control" placeholder="Insert your first name...">
+                    </div>
 
-                        <!-- NAME -->
-                        <div class="row">
-                            <div class="col-md-5">
-                                <label class="form-check-label"></label>
-                                <p>First Name</p>
-                                <input type="text" class="form-control" placeholder="Insert Your First Name...">
-                            </div>
-
-
-                            <div class="col-md-7">
-                                <label class="form-check-label"></label>
-                                <p>Last name</p>
-                                <input type="text" class="form-control" placeholder="Insert Your Last Name...">
-                            </div>
-                        </div>
-
-
-                        <br>
-
-
-                        <!-- BIRTHDAY -->
-                        <div class="row">
-                            <div class="col-md-4">
-                                <label class="form-check-label"></label>
-                                <p>Birth Date</p>
-                                <input type="date" class="form-control" placeholder="dd/mm/yyyy">
-                            </div>
-
-
-                        <!-- Gender -->
-                            <div class="col-md-4">
-                                <label class="form-check-label"></label>
-                                <p>Gender</p>
-                                    <select class="form-select">
-                                        <option>Male</option>
-                                        <option>Female</option>
-                                    </select>
-                            </div>
-
-
-                            <div class="col-md-4">
-                                <label class="form-check-label"></label>
-                                <p>Grade Level</p>
-                                    <select class="form-select">
-                                        <option>Junior CASA</option>
-                                        <option>Junior Advanced CASA</option>
-                                        <option>Advanced CASA</option>
-                                        <option>Grade 1</option>
-                                        <option>Grade 2</option>
-                                        <option>Grade 3</option>
-                                        <option>Grade 4</option>
-                                        <option>Grade 5</option>
-                                        <option>Grade 6</option>
-                                        <option>Grade 7</option>
-                                        <option>Grade 8</option>
-                                        <option>Grade 9</option>
-                                        <option>Grade 10</option>
-                                        <option>Grade 11</option>
-                                        <option>Grade 12</option>
-                                    </select>
-                            </div>
-                        </div>
-
-
-                        <br>
-
-
-                        <div class="row">
-                            <h2 class="text-primary">Contact Details</h2>
-                            <br>
-
-
-                            <div class="col-md-12">
-                                <label class="form-check-label"></label>
-                                <p>Email Address</p>
-                                <input type="text" class="form-control" placeholder="Insert Your Email Address...">
-                            </div>
-                        </div>
-
-
-                        <div class="row">
-                            <div class="col-md-12">
-                                <label class="form-check-label"></label>
-                                <p>Contact Number</p>
-                                <input type="Number" class="form-control" placeholder="Insert Your Number...">
-                            </div>
-                        </div>
-
-
-                        <br>
-
-
-                        <fieldset id="class">
-                            <legend><h2 class="text-primary">Other Information</h2></legend>
-
-
-                            <p>Mode of Learning</p>
-
-
-                            <div class="form-check">
-                                <label class="form-check-label"><input type="radio" name="class" value="online" class="form-check-input">Online</label>
-                            </div>
-
-
-                            <div class="form-check">
-                                <label class="form-check-label"><input type="radio" name="class" value="f2f" class="form-check-input">Face-to-Face</label>
-                            </div>
-                        </fieldset>
-
-
-                        <br>
-
-
-                        <div class="row">
-                            <button class="bg-primary rounded p-2">Submit Enrollment</button>
-                        </div>
+                    <div class="col-md-7">
+                        <label class="form-check-label"></label>
+                        <p>Last name</p>
+                        <input type="text" class="form-control" placeholder="Insert your last name...">
+                    </div>
                 </div>
-            </form>
-        </div>
-    </div>
 
+                <br>
 
-  
+                <!-- BIRTHDAY -->
+                <div class="row">
+                    <div class="col-md-4">
+                        <label class="form-check-label"></label>
+                         <p>Birth Date</p>
+                        <input type="date" class="form-control" placeholder="dd/mm/yyyy">
+                    </div>
 
-  
+                    <!-- Gender -->
+                    <div class="col-md-4">
+                        <label class="form-check-label"></label>
+                        <p>Gender</p>
+                            <select class="form-select">
+                                <option>Male</option>
+                                <option>Female</option>
+                            </select>
+                    </div>
+
+                    <!-- GRADE -->
+                    <div class="col-md-4">
+                        <label class="form-check-label"></label>
+                        <p>Grade Level</p>
+                            <select class="form-select">
+                                <option>Junior CASA</option>
+                                <option>Junior Advanced CASA</option>
+                                <option>Advanced CASA</option>
+                                <option>Grade 1</option>
+                                <option>Grade 2</option>
+                                <option>Grade 3</option>
+                                <option>Grade 4</option>
+                                <option>Grade 5</option>
+                                <option>Grade 6</option>
+                                <option>Grade 7</option>
+                                <option>Grade 8</option>
+                                <option>Grade 9</option>
+                                <option>Grade 10</option>
+                                <option>Grade 11</option>
+                                <option>Grade 12</option>
+                            </select>
+                    </div>
+                </div>
+
+                <br>
+                <h2 class="text-primary">Contact Details</h2>
+
+                <!-- EMAIL -->
+                <div class="row">
+                    <div class="col-md-12">
+                        <label class="form-check-label"></label>
+                        <p>Email Address</p>
+                        <input type="text" class="form-control" placeholder="Insert Your Email Address...">
+                    </div>
+                </div>
+
+                <!-- NUMBER -->
+                <div class="row">
+                    <div class="col-md-12">
+                        <label class="form-check-label"></label>
+                        <p>Contact Number</p>
+                        <input type="Number" class="form-control" placeholder="Insert Your Number...">
+                    </div>
+                </div>
+
+                <br>
+
+                <h2 class="text-primary">Other Information</h2>
+                <p>Mode of Learning</p>
+
+                <div class="form-check">
+                    <label class="form-check-label"><input type="radio" name="class" value="online" class="form-check-input">Online</label>
+                </div>
+
+                <div class="form-check">
+                    <label class="form-check-label"><input type="radio" name="class" value="f2f" class="form-check-input">Face-to-Face</label>
+                </div>
+
+                <br>
+                <br>
+
+                <div class="row">
+                    <button class="bg-primary rounded p-2 text-light">Submit Enrollment</button>
+                </div>
+       </div>
+    </form>
+
+    <br>
+    <br>
+    <br>
+
+    <!-- FOOTER -->
+    <footer class="text-center bg-dark text-light">© 2026 | Hamdy Dimangadap, Alia Gonzales, Summer Zapanta | Q2 Project | 9-Emerald</footer>
+
 </body>
 </html>
