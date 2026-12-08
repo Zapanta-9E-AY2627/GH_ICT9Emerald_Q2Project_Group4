@@ -1,20 +1,12 @@
-.d-flex{
-position: sticky;
-left: auto;
-}
-
 .index-page{
-background-image: url(Advancing\ the\ Montessori\ Way.png); 
-max-width: none;
-min-height: 250vh;
+    background-image: url(Advancing\ the\ Montessori\ Way.png); 
     background-repeat: no-repeat;
     background-size: cover;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 .aboutus-page{
-background-image: url(Advancing\ the\ Montessori\ Way.png); 
-min-height: 100vh;
+    background-image: url(https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/308f6785-a4ae-4970-a7ef-8a3236344bff/JAR_2646a.jpg?format=1000w); 
     background-repeat: no-repeat;
     background-size: cover;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -34,53 +26,44 @@ min-height: 100vh;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.rounded-circle{
-    width: 100px;
-    padding: 5px;
+.courses-page{
+    background-image: url(https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/38df9671-1633-4828-b705-5972dadf6a57/OBMC+Quadrangle+2.jpg?format=1000w);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.d-flex{
+    position: sticky;
+    left: auto;
 }
 
 .button-row {
-  display: flex;
-  justify-content: center; 
-  align-items: center;    
-  gap: 12px;
-  flex-wrap: wrap;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    gap: 12px;
+    flex-wrap: wrap;
 }
-.container{
-    border-radius: 10px;
-
-}
-
-.contact-us-boxxx {
-  display: flex; 
-  gap: 20px;     
-}
-
-.box {
-  flex: 1;      
-}
-
-h2{
-    margin-top: 10px;
-}
-
-
-
-.rounded-circle{
-    width: 100px;
-    padding: 5px;
-}
-
 
 .container{
     border-radius: 10px;
 }
 
-
-h2{
-    margin-top: 10px;
+#home-pictures{
+    gap: 25px; 
+    align-items: center;
+    justify-content: center;
 }
 
-.row{
-    gap: 5px;
+footer{
+    width: 100%;
+    bottom: 0;
+    padding: 20px;
+}
+
+.photo-size{
+    width: 350px;
+    height: 325px;
+    object-fit: cover;
 }
